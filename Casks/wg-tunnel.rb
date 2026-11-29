@@ -1,6 +1,6 @@
 cask "wg-tunnel" do
-  version "2.5.1"
-  sha256 "09e0afce562862d64ff9a272059e20b9fc05cb5310ebe1d0b22a6c774f7ae0d9"
+  version "2.6.0"
+  sha256 "f512895de44f8e185e76046bf2bbaffa614db51bfeffaa5b776017b86d47cd9b"
 
   url "https://github.com/wgtunnel/desktop/releases/download/v#{version}/wgtunnel-#{version}-mac-arm64.dmg"
   name "WG Tunnel"
