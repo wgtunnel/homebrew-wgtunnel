@@ -18,7 +18,7 @@ automatically shortly after each release via a repository dispatch.
 
 ## Uninstall
 
-Before uninstalling, use **Settings -> General -> Remove background service** in the app
+Before uninstalling, use **Support -> Remove background service** in the app
 itself, then:
 
 ```bash

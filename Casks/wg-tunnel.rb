@@ -31,7 +31,7 @@ cask "wg-tunnel" do
     launch the app, which needs a one-time approval in System Settings -> General -> Login
     Items & Extensions.
 
-    Before uninstalling, use Settings -> General -> Remove background service in the app
+    Before uninstalling, use Support -> Remove background service in the app
     itself, then run `brew uninstall --zap wg-tunnel`. Skipping that step leaves the daemon
     running until you reboot (macOS has no hook that automatically uninstalls the daemon when 
     the app bundle is removed).
